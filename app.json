@@ -1,20 +1,21 @@
 {
   "expo": {
-    "name": "mobile-app",
+    "scheme" : "lgu-traffic",
+    "name": "LGU-Traffic",
     "slug": "mobile-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/tara.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "TEAL",
+        "foregroundImage": "",
+        "backgroundImage": "",
+        "monochromeImage": ""
       }
     },
     "web": {
