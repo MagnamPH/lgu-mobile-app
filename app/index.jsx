@@ -11,6 +11,7 @@ import {
     ScrollView,
 } from 'react-native';
 import { styles } from '../styles';
+import { router } from 'expo-router';
 import LoginForm from '../components/LoginForm';
 import SignUpForm from '../components/SignUpForm';
 
@@ -90,6 +91,26 @@ export default function Index() {
                         <View key={isLogin ? 'login' : 'signup'}>
                             {isLogin ? <LoginForm /> : <SignUpForm />}
                         </View>
+
+                        {isLogin && (
+                            <TouchableOpacity
+                                onPress={() => router.push('/tabs/resident')}
+                                activeOpacity={0.8}
+                                style={{
+                                    marginTop: 12,
+                                    paddingVertical: 12,
+                                    paddingHorizontal: 20,
+                                    borderRadius: 10,
+                                    borderWidth: 1,
+                                    borderColor: '#888',
+                                    alignItems: 'center',
+                                }}
+                            >
+                                <Text style={{ fontSize: 15, fontWeight: '600' }}>
+                                    View Resident Page
+                                </Text>
+                            </TouchableOpacity>
+                        )}
 
                         <Text style={styles.bottomText}>
                             {isLogin ? "Don't have an account? " : 'Already have an account? '}
